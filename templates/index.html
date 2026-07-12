@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>
+AI Skill Gap Analyzer
+</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f7ff;
+text-align:center;
+}
+
+.container{
+
+margin:50px auto;
+width:500px;
+background:white;
+padding:30px;
+border-radius:15px;
+
+}
+
+
+select,input{
+
+width:90%;
+padding:12px;
+margin:10px;
+
+}
+
+
+button{
+
+background:#2563eb;
+color:white;
+padding:12px 25px;
+border:none;
+border-radius:10px;
+
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>
+AI Skill Gap Analyzer
+</h1>
+
+
+<p>
+Analyze Skills, Build Your Career, Become Job Ready
+</p>
+
+
+
+<form action="/analyze" method="POST">
+
+
+<h3>
+Select Your Career Role
+</h3>
+
+
+<select name="career">
+
+
+{% for role in roles %}
+
+<option value="{{role}}">
+{{role}}
+</option>
+
+
+{% endfor %}
+
+
+</select>
+
+
+
+<h3>
+Enter Your Skills
+</h3>
+
+
+<input 
+type="text"
+name="skills"
+placeholder="Example: Python, SQL, HTML"
+>
+
+
+<br>
+
+
+<button type="submit">
+
+Analyze Skills
+
+</button>
+
+
+
+</form>
+
+
+</div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ content.title }}</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background:#f4f6f9;
+            padding:30px;
+        }
+
+        .box{
+            background:white;
+            padding:25px;
+            border-radius:12px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+            max-width:900px;
+            margin:auto;
+        }
+
+        pre{
+            background:#272822;
+            color:white;
+            padding:15px;
+            border-radius:8px;
+            overflow:auto;
+        }
+
+        h1{
+            color:#007bff;
+        }
+
+        .resource-btn{
+            display:inline-block;
+            margin:10px 10px 10px 0;
+            padding:10px 15px;
+            background:#007bff;
+            color:white;
+            text-decoration:none;
+            border-radius:8px;
+        }
+
+        .resource-btn:hover{
+            background:#0056b3;
+        }
+
+        .back-btn{
+            display:inline-block;
+            margin-top:20px;
+            text-decoration:none;
+            color:#007bff;
+            font-weight:bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h1>{{ content.title }}</h1>
+
+    <h2>Definition</h2>
+    <p>{{ content.definition }}</p>
+
+    <h2>Example Code</h2>
+    <pre>{{ content.example }}</pre>
+
+    <h2>Output</h2>
+    <pre>{{ content.output }}</pre>
+
+    <h2>Practice Question</h2>
+    <p>{{ content.practice }}</p>
+
+    <h2>Learning Resources</h2>
+
+    <a href="{{ content.youtube }}" target="_blank" class="resource-btn">
+        📺 Watch Video Tutorial
+    </a>
+
+    <a href="{{ content.docs }}" target="_blank" class="resource-btn">
+        📚 Official Documentation
+    </a>
+
+    <a href="{{ content.practice_link }}" target="_blank" class="resource-btn">
+        💻 Practice Exercises
+    </a>
+
+    <br><br>
+
+    <a href="/learn/python" class="back-btn">
+        ← Back to Topics
+    </a>
+
+</div>
+
+</body>
+</html>

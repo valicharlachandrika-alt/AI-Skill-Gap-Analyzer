@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>
+Skill Result
+</title>
+
+</head>
+
+
+<body>
+
+
+<h1>
+Skill Analysis Result
+</h1>
+
+
+<h2>
+Career:
+{{career}}
+</h2>
+
+
+<h2>
+Job Readiness Score:
+{{score}} %
+</h2>
+
+
+
+<h3>
+Completed Skills
+</h3>
+
+
+<ul>
+
+{% for skill in completed %}
+
+<li>
+{{skill}}
+</li>
+
+{% endfor %}
+
+</ul>
+
+
+
+<h3>
+Missing Skills
+</h3>
+
+
+<ul>
+
+{% for skill in missing %}
+
+<li>
+{{skill}}
+</li>
+
+{% endfor %}
+
+</ul>
+
+
+
+<a href="/roadmap">
+
+Generate Roadmap
+
+</a>
+
+
+</body>
+
+
+</html>
